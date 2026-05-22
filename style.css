@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap');
+
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+body{
+	background-image: url('./images/bg-pattern-top.svg'), url('./images/bg-pattern-bottom.svg');
+	background-color: hsl(185, 75%, 39%);
+	background-repeat: no-repeat;
+	background-position: left top, right bottom;
+	background-size: 50%, 50%;
+	font-family: "Kumbh Sans", sans-serif;
+	font-size: 18px;
+	min-height: 100vh;
+}
+.container{
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.container .card{
+	background-color: hsl(225, 10%, 92%);
+	width: clamp(280px, 50%, 350px);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	border-radius: 10px;
+	overflow: hidden
+}
+.container .card .card-head{
+	position: relative;
+	width: 100%;
+  min-height: 140px;
+  background-image: url('./images/bg-pattern-card.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.container .card .card-head .avatar-container {
+	position: absolute;
+	left: 50%;
+	bottom: 0;
+	transform: translate(-50%, 50%);
+	width: 100px;
+	height: 100px;
+	background-color: white;
+	border-radius: 50%;
+	padding: 5px;
+
+}
+.container .card .card-head .avatar-container img {
+	width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.container .card .card-body{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	row-gap: 12px;
+	align-items: center;
+	padding: 60px 12px 24px 12px;
+}
+.container .card .card-body h3{
+	font-size: 16px;
+	font-weight: 700;
+	color: hsl(229, 23%, 23%);
+}
+.container .card .card-body span{
+	color:hsl(227, 10%, 80%);
+	padding-left: 8px;
+}
+.container .card .card-body p{
+	font-size: 14px;
+	font-weight: 400;
+	color:hsl(227, 10%, 80%);
+}
+
+.container .card .card-footer{
+	width: 100%;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	padding: 24px 12px;
+	border-top: 1px solid hsl(227, 10%, 85%);
+}
+.container .card .card-footer .footer-info{
+	text-align: center;
+}
+.container .card .card-footer .footer-info h3{
+	font-size: 16px;
+	font-weight: 700;
+	color: hsl(229, 23%, 23%);
+}
+.container .card .card-footer .footer-info p{
+	font-size: 12px;
+	font-weight: 400;
+	color:hsl(227, 10%, 80%);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
